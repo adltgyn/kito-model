@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use the KITO Model, please cite the associated conceptual paper."
+title: "KITO Model"
+type: software
+authors:
+  - family-names: "Tuğyan"
+    given-names: "Adil"
+    orcid: "https://orcid.org/0009-0001-2382-5510"
+repository-code: "https://github.com/adltgyn/kito-model"
+url: "https://adltgyn.github.io/kito-model/"
+preferred-citation:
+  type: report
+  title: "The KITO Model: A Teacher-Led Pedagogical Design Model for AI-Supported Personalized Learning"
+  authors:
+    - family-names: "Tuğyan"
+      given-names: "Adil"
+      orcid: "https://orcid.org/0009-0001-2382-5510"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.21888239"
+  publisher:
+    name: "Zenodo"
